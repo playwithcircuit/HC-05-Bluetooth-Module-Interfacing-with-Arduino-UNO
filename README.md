@@ -186,4 +186,4 @@ These features can be explored to establish wireless communication between two A
 
 ---
 
-**For the complete tutorial and detailed explanation, visit **Play with Circuit**.
+For the complete tutorial and detailed explanation, visit **Play with Circuit**.
